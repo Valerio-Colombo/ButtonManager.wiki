@@ -3,7 +3,7 @@ Welcome to the TouchSensing wiki!
 This Arduino library can be use to manage a bunch of buttons in different way. For example we can create a slider out of an arbitrary number of adiacent buttons or we can manage the interaction with multiple buttons with ease.
 
 There are two main classes:
-* **Button** this class represent a normal button but with some extra features.
+* **[Button](https://github.com/Valerio-Colombo/TouchSensing/wiki/Button)** this class represent a normal button but with some extra features.
 * **[Slider](https://github.com/Valerio-Colombo/TouchSensing/wiki/Slider)** this class represent a slider/seekbar. It manages a group of button to treat them as a slider/seekbar.
 
 In addition to this classes we have two support enum:
