@@ -1,1 +1,1 @@
-Slider page
+A Slider is a class that represent a slider/seekbar. In the physical world this class is used to control a sequential collection of buttons which act as a slider.
