@@ -65,14 +65,11 @@ An invalid number of buttons is pressed when non consecutive buttons are pressed
 `void setHoldThreshold(int value)`\
 Sets minimum amount of milliseconds that must elapse in order to change the progress of the Slider.
 
-**Notes**\
-Default value is 150ms.
-
 **Parameters**\
 int value: number of milliseconds that must elapse in order to change the progress of the Slider.
 
 **Notes**\
-It's like a debouncer setting.
+Default value is 150ms.
 
 ***
 
