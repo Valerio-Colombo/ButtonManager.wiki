@@ -2,11 +2,11 @@ A Slider is a class that represent a slider/seekbar. In the physical world this 
 
 ## Costructors
 Accepts an array containing digital pins attached to the buttons.\
-`Slider(int size, int digitalPin[])`\
-**Parameters**
+`Slider(int size, int digitalPin[])`
 * int size: number of buttons componing the slider.
-* int digitalPin[]: array of pins used by slider buttons.
-**Returns**
+* int digitalPin[]: array of pins directly used by slider buttons.
+
+**Returns**\
 Slider object
 
 Accepts the pins used by a static shift register.\
