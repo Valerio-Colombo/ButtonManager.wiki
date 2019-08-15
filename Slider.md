@@ -30,21 +30,47 @@ It doesn't matter how many shift register are daisy chained. The only thing that
 
 ## Functions
 
-Returns current transition of the Slider.\
-`Transition getTransition()`
+`Transition getTransition()`\
+Returns current Transition of the Slider.
+
+**Returns**
+* PRESSED if SLider goes from OFF to ON.
+* RELEASED if Slider goes from ON to OFF.
+* NONE if Slider State hasn't changed.
 
 ***
 
-State getState();
+`State getState()`\
+Returns current State of the slider.
+
+**Returns**
+* ON if Slider is being pressed.
+* OFF if Slider is not being pressed.
 
 ***
 
-int getProgress();
+`int getProgress()`\
+Returns current progress of Slider.
+
+**Returns**\
+Current value of slider if pressed or returns last progress value if not pressed.
+If an invalid number of buttons is pressed the function returns -1.
+
+**Notes**\
+The number of steps of the slider is (NumOfButtons*2)-1. Because we count also when user presses two consecutive buttons as a standalone step.
+An invalid number of buttons is pressed when non consecutive buttons are pressed or more than two button are pressed.
 
 ***
 
-int setHoldThreshold(int value);
+`void setHoldThreshold(int value)`\
+Sets minimum amount of milliseconds that must elapse in order to change the progress of the Slider.
+
+**Parameters**\
+int value: number of milliseconds that must elapse in order to change the progress of the Slider.
+
+**Notes**\
+It's like a debouncer setting.
 
 ***
 
-void updateStatus();
+`void updateStatus()`
