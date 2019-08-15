@@ -73,4 +73,8 @@ It's like a debouncer setting.
 
 ***
 
-`void updateStatus()`
+`void updateStatus()`\
+This function is called to make a reading of the slider and update its status.
+
+**Notes**\
+This function must be called every time we want to read the slider. So usually it's placed at the beginning  of the `void loop`.
