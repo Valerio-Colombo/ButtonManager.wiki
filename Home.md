@@ -4,7 +4,7 @@ This Arduino library can be use to manage a bunch of buttons in different way. F
 
 There are two main classes:
 * **Button** this class represent a normal button but with some extra features.
-* **Slider** this class represent a slider/seekbar. It manages a group of button to treat them as a slider/seekbar.
+* **[Slider](https://github.com/Valerio-Colombo/TouchSensing/wiki/Slider)** this class represent a slider/seekbar. It manages a group of button to treat them as a slider/seekbar.
 
 In addition to this classes we have two support enum:
 * **State** this enum represent the present state of a Button or a Slider. There are two State
